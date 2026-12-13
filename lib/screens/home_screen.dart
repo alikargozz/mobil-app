@@ -186,7 +186,7 @@ class _HomeScreenState extends State<HomeScreen> {
                                         minHeight: 18,
                                       ),
                                       child: Text(
-                                        '$cartCount',
+                                        '₺cartCount',
                                         textAlign: TextAlign.center,
                                         style: const TextStyle(
                                           color: Colors.white,

@@ -31,7 +31,7 @@ class Product {
       tagline: json['tagline'] as String? ?? '',
       description: json['description'] as String? ?? '',
       price: json['price'] as String? ?? '',
-      currency: json['currency'] as String? ?? 'USD',
+      currency: json['currency'] as String? ?? 'TRY',
       image: json['image'] as String? ?? '',
       specs: parsedSpecs,
     );

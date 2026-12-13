@@ -42,7 +42,7 @@ class _CartScreenState extends State<CartScreen> {
       }
       buffer.write(digits[i]);
     }
-    return '\$$buffer';
+    return '\₺₺buffer';
   }
 
   Future<void> _handleCheckout() async {
@@ -71,7 +71,7 @@ class _CartScreenState extends State<CartScreen> {
           style: TextStyle(fontWeight: FontWeight.w700),
         ),
         content: Text(
-          '$count adet ürün ($totalLabel) için demo siparişiniz oluşturuldu.',
+          '₺count adet ürün (₺totalLabel) için demo siparişiniz oluşturuldu.',
         ),
         actions: [
           TextButton(
@@ -186,7 +186,7 @@ class _CartScreenState extends State<CartScreen> {
                                 const SizedBox(height: 4),
                                 Text(
                                   item.quantity > 1
-                                      ? '${item.product.price} × ${item.quantity}'
+                                      ? '₺{item.product.price} × ₺{item.quantity}'
                                       : item.product.price,
                                   style: const TextStyle(
                                     fontSize: 13,
@@ -226,7 +226,7 @@ class _CartScreenState extends State<CartScreen> {
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         Text(
-                          'Toplam ($_totalCount ürün)',
+                          'Toplam (₺_totalCount ürün)',
                           style: const TextStyle(
                             fontSize: 14,
                             color: Color(0xFF636366),

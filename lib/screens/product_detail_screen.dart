@@ -188,7 +188,7 @@ class ProductDetailScreen extends StatelessWidget {
                       ..hideCurrentSnackBar()
                       ..showSnackBar(
                         SnackBar(
-                          content: Text('${product.name} sepete eklendi.'),
+                          content: Text('₺{product.name} sepete eklendi.'),
                           duration: const Duration(seconds: 2),
                           behavior: SnackBarBehavior.floating,
                           margin: const EdgeInsets.fromLTRB(16, 0, 16, 76),

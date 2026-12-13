@@ -11,8 +11,8 @@ void main() {
       'name': 'HomePod Mini',
       'tagline': 'Renkli tasarım.',
       'description': 'Kompakt akıllı hoparlör.',
-      'price': '\$99',
-      'currency': 'USD',
+      'price': '\₺99',
+      'currency': 'TRY',
       'image': 'assets/images/homepod_mini.png',
       'specs': {'boyut': '8.4 cm', 'ses': '360 derece'},
     };
